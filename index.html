@@ -1,0 +1,851 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light" data-movimento="pausado">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gabriel Dembinski | Desenvolvimento Web e Suporte Técnico</title>
+  <meta name="description"
+    content="Conheça o portfólio de Gabriel Dembinski dos Santos, estudante do IFPA em Itaituba, Pará. Desenvolvimento de sites, bancos de dados, suporte técnico e serviços de informática.">
+  <meta name="author" content="Gabriel Dembinski dos Santos">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Gabriel Dembinski | Desenvolvimento Web e Suporte Técnico">
+  <meta property="og:description"
+    content="Conheça meus projetos e serviços de informática. Atendimento presencial em Itaituba, Pará, e remoto.">
+  <meta property="og:image" content="assets/images/perfil.jpg">
+  <meta property="og:image:alt" content="Retrato profissional de Gabriel Dembinski dos Santos">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:image" content="assets/images/perfil.jpg">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js"></script>
+</head>
+
+<body>
+  <a class="pular" href="#inicio">Pular para o conteúdo</a>
+  <!-- Símbolos locais. Referências no mesmo documento funcionam também via file://. -->
+  <svg class="simbolos" xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true">
+    <symbol id="gd" viewBox="0 0 68 40">
+      <path id="letra-g" fill="currentColor"
+        d="M33 7.2 27.7 13A11.6 11.6 0 0 0 8 20c0 9.2 10 14.7 18.3 9.8v-5.4h-8.2l3.2-7H34v16.7A21 21 0 0 1 19.3 39 19 19 0 1 1 33 7.2Z" />
+      <path id="letra-d" fill="var(--azul)" fill-rule="evenodd"
+        d="M37 1h11a19 19 0 1 1 0 38H37V13h8v18.3h3a11.3 11.3 0 1 0 0-22.6H33.6Z" />
+    </symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="4" />
+      <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5m11-11L19 5" />
+    </symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24">
+      <path d="M21.4 13.1A9.5 9.5 0 0 1 10.9 2.6a9.5 9.5 0 1 0 10.5 10.5Z" />
+    </symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24">
+      <path d="M3 5h18M3 12h18M3 19h18" />
+    </symbol>
+    <symbol id="i-x" viewBox="0 0 24 24">
+      <path d="m5 5 14 14M5 19 19 5" />
+    </symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24">
+      <path d="M5 12h14m-6-6 6 6-6 6" />
+    </symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24">
+      <path d="M5 19 19 5M6 5h13v13" />
+    </symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24">
+      <rect x="2" y="4" width="20" height="16" rx="3" />
+      <path d="m2 7 10 6 10-6" />
+    </symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24">
+      <rect x="8" y="8" width="13" height="13" rx="2" />
+      <path d="M15 4V3H4a1 1 0 0 0-1 1v11h1" />
+    </symbol>
+    <symbol id="i-map-pin" viewBox="0 0 24 24">
+      <path d="M20 10c0 5.9-8 12-8 12S4 15.9 4 10a8 8 0 1 1 16 0Z" />
+      <circle cx="12" cy="10" r="2.8" />
+    </symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24">
+      <rect x="2" y="3" width="20" height="14" rx="2.5" />
+      <path d="M12 17v4m-4 0h8" />
+    </symbol>
+    <symbol id="i-code-xml" viewBox="0 0 24 24">
+      <path d="m6.5 7-5 5 5 5m11-10 5 5-5 5M14 4l-4 16" />
+    </symbol>
+    <symbol id="i-terminal" viewBox="0 0 24 24">
+      <path d="m4 5 7 7-7 7m9 0h7" />
+    </symbol>
+    <symbol id="i-database" viewBox="0 0 24 24">
+      <ellipse cx="12" cy="5.5" rx="8.5" ry="3.5" />
+      <path d="M3.5 5.5v13c0 4.6 17 4.6 17 0v-13m-17 6.5c0 4.6 17 4.6 17 0" />
+    </symbol>
+    <symbol id="i-message-circle" viewBox="0 0 24 24">
+      <path d="m3 21 1.5-4A9.3 9.3 0 1 1 8 20Z" />
+    </symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9.5" />
+      <path d="M12 6v6l4 2" />
+    </symbol>
+    <symbol id="i-users" viewBox="0 0 24 24">
+      <circle cx="9" cy="8" r="4" />
+      <path d="M2 21v-2q0-4 4-4h6q4 0 4 4v2m1-17a4 4 0 0 1 0 8m2 3q3 1 3 4v2" />
+    </symbol>
+    <symbol id="i-book-open" viewBox="0 0 24 24">
+      <path d="M12 6Q9 3 2 4v15q6-1 10 2 4-3 10-2V4q-7-1-10 2v15" />
+    </symbol>
+    <symbol id="i-target" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="10" />
+      <circle cx="12" cy="12" r="6" />
+      <circle cx="12" cy="12" r="2" />
+    </symbol>
+    <symbol id="i-shield-check" viewBox="0 0 24 24">
+      <path d="m12 2 8 3v7c0 6-8 10-8 10s-8-4-8-10V5Zm-4 10 3 3 5-6" />
+    </symbol>
+    <symbol id="i-lightbulb" viewBox="0 0 24 24">
+      <path d="M9 17c0-3-4-4-4-8a7 7 0 1 1 14 0c0 4-4 5-4 8Zm1 4h4" />
+    </symbol>
+    <symbol id="i-circle-check" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9.5" />
+      <path d="m8 12 3 3 5-6" />
+    </symbol>
+    <symbol id="i-git-branch" viewBox="0 0 24 24">
+      <path d="M6 3v12m0 0q12 0 12-6" />
+      <circle cx="6" cy="18" r="3" />
+      <circle cx="18" cy="6" r="3" />
+    </symbol>
+    <symbol id="i-file-text" viewBox="0 0 24 24">
+      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Zm0 0v6h6M8 12h8m-8 5h6" />
+    </symbol>
+    <symbol id="i-palette" viewBox="0 0 24 24">
+      <path d="M22 11q0 4-5 4t-3 4q2 3-2 3A10 10 0 1 1 22 11Z" />
+      <path stroke-width="3" d="M7 10h0m5-3h0m5 3h0M7 15h0" />
+    </symbol>
+    <symbol id="i-brain" viewBox="0 0 24 24">
+      <path
+        d="M12 5a3 3 0 0 0-6 0 4 4 0 0 0-2 6 4 4 0 0 0 1 7 3.5 3.5 0 0 0 7 0V5a3 3 0 0 1 6 0 4 4 0 0 1 2 6 4 4 0 0 1-1 7 3.5 3.5 0 0 1-7 0M8 13q4 0 4-5 0 5 4 5M6 5v2m12-2v2" />
+    </symbol>
+    <symbol id="i-store" viewBox="0 0 24 24">
+      <path
+        d="M5 3h14l3 6a3.4 3.4 0 0 1-6.7 0 3.3 3.3 0 0 1-6.6 0A3.4 3.4 0 0 1 2 9Zm-1 9v9h16v-9M10 21v-6h4v6M9 9l1-6m5 6-1-6" />
+    </symbol>
+    <symbol id="i-graduation-cap" viewBox="0 0 24 24">
+      <path d="m2 9 10-5 10 5-10 5L2 9Zm4 2v6q6 5 12 0v-6m4-2v7" />
+    </symbol>
+  </svg>
+
+  <header class="topo">
+    <div class="container barra">
+      <a class="marca" href="#inicio" aria-label="Gabriel Dembinski, início">
+        <svg aria-hidden="true" viewBox="0 0 68 40">
+          <!-- As máscaras seguem o centro de cada letra e preservam o desenho original. -->
+          <defs>
+            <mask id="tracado-g" maskUnits="userSpaceOnUse" x="0" y="0" width="68" height="40">
+              <path pathLength="1" d="M33 11C24-1 4 4 4 20S21 39 30 32V21H17" />
+            </mask>
+            <mask id="tracado-d" maskUnits="userSpaceOnUse" x="0" y="0" width="68" height="40">
+              <path pathLength="1" d="M33 5H48a15 15 0 0 1 0 30H41V12" />
+            </mask>
+          </defs>
+          <use href="#letra-g"></use>
+          <use href="#letra-d"></use>
+        </svg>
+      </a>
+      <button class="alternar-menu botao-icone" type="button" aria-label="Abrir menu" aria-expanded="false"
+        aria-controls="menu">
+        <svg class="icone" aria-hidden="true">
+          <use href="#i-menu"></use>
+        </svg>
+      </button>
+      <nav id="menu" class="menu" aria-label="Navegação principal">
+        <a href="#inicio" aria-current="location">Início</a>
+        <a href="#sobre">Sobre mim</a>
+        <a href="#formacao">Formação</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#experiencias">Experiências</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <div class="acoes-topo">
+        <button class="tema botao-icone" type="button" aria-label="Ativar modo escuro">
+          <svg aria-hidden="true" class="icone lua">
+            <use href="#i-moon"></use>
+          </svg>
+          <svg aria-hidden="true" class="icone sol">
+            <use href="#i-sun"></use>
+          </svg>
+        </button>
+        <a class="botao primario" href="#contato">Fale comigo<svg aria-hidden="true" class="icone">
+            <use href="#i-arrow-up-right"></use>
+          </svg></a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="inicio" id="inicio" aria-labelledby="nome" tabindex="-1">
+      <div class="container apresentacao">
+        <div class="perfil">
+          <p class="disponivel">Disponível para oportunidades e projetos</p>
+          <h1 id="nome"><span>Gabriel Dembinski</span> <span>dos Santos<span class="ponto"
+                aria-hidden="true">.</span></span></h1>
+          <p class="profissao">Desenvolvimento Web &amp; Suporte Técnico</p>
+          <p class="resumo">Sou estudante do IFPA, apaixonado por tecnologia e desenvolvimento de soluções digitais.
+            Tenho experiência prática com criação de sites, bancos de dados e suporte técnico. Busco minha primeira
+            oportunidade profissional na área de TI e também desenvolvo projetos como freelancer.</p>
+          <ul class="localidade">
+            <li><svg class="icone" aria-hidden="true">
+                <use href="#i-map-pin"></use>
+              </svg>Itaituba, Pará — Brasil</li>
+            <li><svg class="icone" aria-hidden="true">
+                <use href="#i-monitor"></use>
+              </svg>Presencial e remoto</li>
+          </ul>
+          <div class="acoes-perfil">
+            <a class="botao primario" href="#projetos">Conheça meu trabalho<svg class="icone" aria-hidden="true">
+                <use href="#i-arrow"></use>
+              </svg></a>
+            <a class="botao secundario" href="#servicos">Solicitar um serviço</a>
+            <a class="botao link" href="#contato"><svg class="icone" aria-hidden="true">
+                <use href="#i-mail"></use>
+              </svg>Entrar em contato</a>
+          </div>
+        </div>
+
+        <!-- As três áreas ao redor da foto levam às habilidades correspondentes. -->
+        <div class="retrato">
+          <!-- Cada trilha liga os círculos na ordem indicada, começando pelo índice zero. -->
+          <svg class="rede" aria-hidden="true" viewBox="0 0 920 800">
+            <g data-trilha="0 1 3 5 6" data-ramos="1 2 3|1 4">
+              <path class="ligacoes"
+                d="M110 284 149 222 193 139 274 87 334 109M149 222 212 243 193 139M149 222 122 147" />
+              <circle cx="110" cy="284" r="3" />
+              <circle cx="149" cy="222" r="4" />
+              <circle cx="212" cy="243" r="3.5" />
+              <circle cx="193" cy="139" r="4" />
+              <circle cx="122" cy="147" r="2" />
+              <circle cx="274" cy="87" r="3.5" />
+              <circle cx="334" cy="109" r="2.5" />
+            </g>
+            <g data-trilha="0 1 2 3 5 6" data-ramos="3 1 5|3 4">
+              <path class="ligacoes"
+                d="M583 72 680 118 765 80 810 176 755 248 835 326M810 176 680 118 755 248M810 176 902 161" />
+              <circle cx="583" cy="72" r="3" />
+              <circle cx="680" cy="118" r="4.5" />
+              <circle cx="765" cy="80" r="3" />
+              <circle cx="810" cy="176" r="4" />
+              <circle cx="902" cy="161" r="3" />
+              <circle cx="755" cy="248" r="3.5" />
+              <circle cx="835" cy="326" r="3" />
+            </g>
+            <g data-trilha="5 3 1 0" data-ramos="3 2 1 4">
+              <path class="ligacoes" d="M900 524 812 555 741 632 635 693M812 555 841 685 741 632 720 726" />
+              <circle cx="635" cy="693" r="3" />
+              <circle cx="741" cy="632" r="4.5" />
+              <circle cx="841" cy="685" r="3.5" />
+              <circle cx="812" cy="555" r="4" />
+              <circle cx="720" cy="726" r="2.5" />
+              <circle cx="900" cy="524" r="3" />
+            </g>
+            <g data-trilha="0 1 2 3" data-ramos="1 4 2">
+              <path class="ligacoes" d="M151 523 165 609 247 675 357 716M165 609 157 702 247 675" />
+              <circle cx="151" cy="523" r="2.5" />
+              <circle cx="165" cy="609" r="4" />
+              <circle cx="247" cy="675" r="3.5" />
+              <circle cx="357" cy="716" r="2.5" />
+              <circle cx="157" cy="702" r="3" />
+            </g>
+          </svg>
+          <div class="orbita" aria-hidden="true"><span></span></div>
+          <img class="foto" src="assets/images/perfil.jpg" width="1254" height="1254" fetchpriority="high"
+            alt="Gabriel Dembinski dos Santos com camisa azul-marinho">
+          <a class="atalho atalho--web" href="#web" aria-label="Habilidades em desenvolvimento web">
+            <svg class="icone" aria-hidden="true">
+              <use href="#i-code-xml"></use>
+            </svg>
+            <span>Desenvolvimento web</span>
+          </a>
+          <a class="atalho atalho--dados" href="#dados" aria-label="Habilidades em banco de dados">
+            <svg class="icone" aria-hidden="true">
+              <use href="#i-database"></use>
+            </svg>
+            <span>Banco de dados</span>
+          </a>
+          <a class="atalho atalho--suporte" href="#suporte" aria-label="Habilidades em infraestrutura e suporte">
+            <svg class="icone" aria-hidden="true">
+              <use href="#i-monitor"></use>
+            </svg>
+            <span>Suporte técnico</span>
+          </a>
+        </div>
+        <button type="button" class="movimento" hidden>
+          <svg class="icone" aria-hidden="true" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="9.5" />
+            <path class="iniciar" d="m10 8 6 4-6 4Z" />
+            <path class="pausar" d="M9.5 8.5v7m5-7v7" />
+          </svg>
+          <span></span>
+        </button>
+      </div>
+      <a class="explorar" href="#sobre"><span class="mouse" aria-hidden="true"></span>Role para explorar</a>
+    </section>
+
+    <section id="sobre" class="secao" aria-labelledby="titulo-sobre">
+      <div class="container sobre">
+        <div class="biografia" data-entrada>
+          <div class="cabecalho-secao">
+            <p class="rotulo">Sobre mim</p>
+            <h2 id="titulo-sobre">Um pouco sobre mim</h2>
+          </div>
+          <p>Meu nome é Gabriel Dembinski dos Santos e sou estudante do Instituto Federal do Pará, Campus Itaituba. Na
+            informática, o que mais desperta minha curiosidade é entender como os sistemas funcionam, da programação à
+            organização dos bancos de dados.</p>
+          <p>Aprendo nas aulas, nos projetos acadêmicos e também por conta própria. Já desenvolvi sites, trabalhei com
+            bancos de dados, fiz manutenção de computadores e ajudei outras pessoas a resolver problemas de informática.
+          </p>
+          <p>Sou comunicativo, paciente e persistente. Gosto de entender o que está acontecendo, testar alternativas e
+            explicar o que aprendi. Valorizo a honestidade, o trabalho em equipe e a responsabilidade em cada atividade
+            que assumo.</p>
+          <p>Quero construir uma carreira em tecnologia da informação, crescer como desenvolvedor e criar soluções que
+            facilitem o dia a dia das pessoas e o funcionamento dos negócios.</p>
+        </div>
+        <div class="competencias" data-entrada>
+          <h3>Competências comportamentais</h3>
+          <ul>
+            <li><svg class="icone" aria-hidden="true">
+                <use href="#i-message-circle"></use>
+              </svg>Comunicação</li>
+            <li><svg class="icone" aria-hidden="true">
+                <use href="#i-clock"></use>
+              </svg>Paciência</li>
+            <li><svg class="icone" aria-hidden="true">
+                <use href="#i-users"></use>
+              </svg>Trabalho em equipe</li>
+            <li><svg class="icone" aria-hidden="true">
+                <use href="#i-book-open"></use>
+              </svg>Facilidade de aprendizado</li>
+            <li><svg class="icone" aria-hidden="true">
+                <use href="#i-target"></use>
+              </svg>Persistência</li>
+            <li><svg class="icone" aria-hidden="true">
+                <use href="#i-shield-check"></use>
+              </svg>Honestidade</li>
+            <li><svg class="icone" aria-hidden="true">
+                <use href="#i-lightbulb"></use>
+              </svg>Resolução de problemas</li>
+            <li><svg class="icone" aria-hidden="true">
+                <use href="#i-circle-check"></use>
+              </svg>Responsabilidade</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="formacao" class="secao secao--suave" aria-labelledby="titulo-formacao">
+      <div class="container formacao">
+        <div class="estudos" data-entrada>
+          <div class="cabecalho-secao">
+            <p class="rotulo">Educação</p>
+            <h2 id="titulo-formacao">Formação acadêmica</h2>
+          </div>
+          <h3>Instituto Federal de Educação, Ciência e Tecnologia do Pará — IFPA</h3>
+          <p class="campus">Campus Itaituba — Pará</p>
+          <p>Ensino Médio em andamento, com estudos na área de Informática.</p>
+          <h4>Atividades complementares</h4>
+          <ul class="lista">
+            <li>Participação em feiras científicas</li>
+            <li>Oficinas de tecnologia</li>
+            <li>Eventos tecnológicos</li>
+            <li>Projetos acadêmicos de programação</li>
+            <li>Projetos com bancos de dados</li>
+            <li>Atividades práticas de informática</li>
+          </ul>
+        </div>
+        <ol class="linha-do-tempo" aria-label="Trajetória no IFPA" data-entrada>
+          <li>
+            <h3>Ingresso no IFPA</h3>
+            <p><time datetime="2025-03-13">13 de março de 2025</time></p>
+          </li>
+          <li aria-current="step">
+            <h3>2º ano concluído</h3>
+            <p>Situação acadêmica atual</p>
+          </li>
+          <li>
+            <h3>Início do 3º ano</h3>
+            <p>Previsto para <time datetime="2027-01-25">25 de janeiro de 2027</time></p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="habilidades" class="secao" aria-labelledby="titulo-habilidades">
+      <div class="container habilidades">
+        <div class="cabecalho-secao" data-entrada>
+          <p class="rotulo">Conhecimentos</p>
+          <h2 id="titulo-habilidades">Habilidades técnicas</h2>
+          <p>Tenho nível intermediário em programação e continuo aprendendo com os estudos e a prática em projetos.</p>
+        </div>
+        <div class="grade-habilidades">
+          <article id="web" class="habilidade" data-entrada>
+            <h3><svg class="icone" aria-hidden="true">
+                <use href="#i-code-xml"></use>
+              </svg>Desenvolvimento web</h3>
+            <ul class="tecnologias">
+              <li><img src="assets/icons/html5.svg" alt="" width="22" height="22">HTML5</li>
+              <li><img src="assets/icons/css3.svg" alt="" width="22" height="22">CSS3</li>
+              <li><img src="assets/icons/javascript.svg" alt="" width="22" height="22">JavaScript</li>
+              <li><img src="assets/icons/php.svg" alt="" width="22" height="22">PHP</li>
+            </ul>
+            <ul class="lista">
+              <li>Desenvolvimento de sites</li>
+              <li>Integração com bancos de dados</li>
+            </ul>
+          </article>
+          <article class="habilidade" data-entrada>
+            <h3><svg class="icone" aria-hidden="true">
+                <use href="#i-terminal"></use>
+              </svg>Programação</h3>
+            <ul class="tecnologias">
+              <li><img src="assets/icons/python.svg" alt="" width="22" height="22">Python</li>
+            </ul>
+            <ul class="lista">
+              <li>Lógica de programação</li>
+              <li>Desenvolvimento de sistemas simples</li>
+              <li>Resolução de problemas computacionais</li>
+            </ul>
+          </article>
+          <article id="dados" class="habilidade" data-entrada>
+            <h3><svg class="icone" aria-hidden="true">
+                <use href="#i-database"></use>
+              </svg>Banco de dados</h3>
+            <ul class="tecnologias">
+              <li><img src="assets/icons/mysql.svg" alt="" width="22" height="22">MySQL</li>
+              <li><img src="assets/icons/sql.svg" alt="" width="22" height="22">SQL</li>
+            </ul>
+            <ul class="lista">
+              <li>Criação de bancos de dados</li>
+              <li>Estruturação de tabelas</li>
+              <li>Consultas e manipulação de dados</li>
+            </ul>
+          </article>
+          <article class="habilidade" data-entrada>
+            <h3><svg class="icone" aria-hidden="true">
+                <use href="#i-git-branch"></use>
+              </svg>Versionamento</h3>
+            <ul class="tecnologias">
+              <li><img src="assets/icons/git.svg" alt="" width="22" height="22">Git</li>
+              <li><img src="assets/icons/github.svg" alt="" width="22" height="22">GitHub</li>
+            </ul>
+          </article>
+          <article id="suporte" class="habilidade" data-entrada>
+            <h3><svg class="icone" aria-hidden="true">
+                <use href="#i-monitor"></use>
+              </svg>Infraestrutura e suporte</h3>
+            <ul class="tecnologias">
+              <li><img src="assets/icons/windows.svg" alt="" width="22" height="22">Windows</li>
+              <li><img src="assets/icons/linux.svg" alt="" width="22" height="22">Linux</li>
+            </ul>
+            <ul class="lista">
+              <li>Redes de computadores</li>
+              <li>Configuração de redes</li>
+              <li>Manutenção de computadores</li>
+              <li>Formatação de computadores</li>
+              <li>Instalação de programas</li>
+              <li>Suporte técnico</li>
+            </ul>
+          </article>
+          <article class="habilidade" data-entrada>
+            <h3><svg class="icone" aria-hidden="true">
+                <use href="#i-file-text"></use>
+              </svg>Produtividade</h3>
+            <ul class="tecnologias">
+              <li><img src="assets/icons/microsoftword.svg" alt="" width="22" height="22">Microsoft Word</li>
+              <li><img src="assets/icons/microsoftexcel.svg" alt="" width="22" height="22">Microsoft Excel</li>
+              <li><img src="assets/icons/microsoftpowerpoint.svg" alt="" width="22" height="22">Microsoft PowerPoint
+              </li>
+            </ul>
+            <ul class="lista">
+              <li>Digitação</li>
+              <li>Formatação de documentos</li>
+            </ul>
+          </article>
+          <article class="habilidade" data-entrada>
+            <h3><svg class="icone" aria-hidden="true">
+                <use href="#i-palette"></use>
+              </svg>Design e multimídia</h3>
+            <ul class="tecnologias">
+              <li><img src="assets/icons/canva.svg" alt="" width="22" height="22">Canva</li>
+            </ul>
+            <ul class="lista">
+              <li>Edição de imagens</li>
+              <li>Criação de apresentações</li>
+              <li>Desenvolvimento de artes digitais</li>
+              <li>Edição de vídeos (em aprendizado)</li>
+            </ul>
+          </article>
+          <article class="habilidade" data-entrada>
+            <h3><svg class="icone" aria-hidden="true">
+                <use href="#i-brain"></use>
+              </svg>Inteligência artificial</h3>
+            <ul class="lista">
+              <li>Uso de ferramentas de IA</li>
+              <li>Elaboração de prompts</li>
+              <li>Apoio ao desenvolvimento de código</li>
+              <li>Produtividade com inteligência artificial</li>
+              <li>Pesquisa e organização de informações</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experiencias" class="secao secao--suave" aria-labelledby="titulo-experiencias">
+      <div class="container experiencias">
+        <div class="cabecalho-secao" data-entrada>
+          <p class="rotulo">Trajetória</p>
+          <h2 id="titulo-experiencias">Experiências e atuação prática</h2>
+        </div>
+        <div class="lista-experiencias">
+          <article class="experiencia" data-entrada>
+            <svg class="icone" aria-hidden="true">
+              <use href="#i-monitor"></use>
+            </svg>
+            <h3>Atendimento e suporte em informática</h3>
+            <p>Atuo de forma independente na manutenção e formatação de computadores e ajudo usuários a resolver
+              problemas de informática.</p>
+          </article>
+          <article class="experiencia" data-entrada>
+            <svg class="icone" aria-hidden="true">
+              <use href="#i-code-xml"></use>
+            </svg>
+            <h3>Desenvolvimento web</h3>
+            <p>Crio sites e projetos digitais, desenvolvo funcionalidades básicas e integro páginas web a bancos de
+              dados.</p>
+          </article>
+          <article class="experiencia" data-entrada>
+            <svg class="icone" aria-hidden="true">
+              <use href="#i-file-text"></use>
+            </svg>
+            <h3>Produção de materiais digitais</h3>
+            <p>Crio e organizo documentos, apresentações, materiais gráficos e outros conteúdos digitais para outras
+              pessoas.</p>
+          </article>
+          <article class="experiencia" data-entrada>
+            <svg class="icone" aria-hidden="true">
+              <use href="#i-store"></use>
+            </svg>
+            <h3>Apoio a pequenos negócios</h3>
+            <p>Colaboro nas atividades do dia a dia de comércios e outros empreendimentos de familiares e amigos.</p>
+          </article>
+          <article class="experiencia" data-entrada>
+            <svg class="icone" aria-hidden="true">
+              <use href="#i-graduation-cap"></use>
+            </svg>
+            <h3>Experiências acadêmicas</h3>
+            <p>Aplico conhecimentos de programação, informática e bancos de dados em projetos individuais e em equipe
+              durante minha formação no IFPA.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao projetos" id="projetos" aria-labelledby="titulo-projetos">
+      <div class="container">
+        <div class="cabecalho-secao" data-entrada>
+          <p class="rotulo">Portfólio</p>
+          <h2 id="titulo-projetos">Projetos</h2>
+        </div>
+        <!-- Cada artigo é um projeto independente. Há um exemplo de inclusão no README. -->
+        <article class="projeto" data-entrada>
+          <div class="projeto__texto">
+            <p class="categoria">Projeto acadêmico — Desenvolvimento e Banco de Dados</p>
+            <h3>Banco de Dados para Sistema Escolar</h3>
+            <p>Durante minha formação acadêmica, desenvolvi um banco de dados destinado à organização e apresentação de
+              informações de estudantes em um site escolar. O projeto permitiu aplicar conhecimentos de estruturação de
+              dados e integração entre informações armazenadas e uma interface web.</p>
+            <h4>Competências trabalhadas</h4>
+            <ul class="etiquetas">
+              <li>Organização de dados</li>
+              <li>Estruturação de banco de dados</li>
+              <li>Integração com páginas web</li>
+              <li>Lógica computacional</li>
+              <li>Resolução de problemas</li>
+            </ul>
+          </div>
+          <figure class="escola">
+            <div class="escola__cabecalho">
+              <span class="escola__icone">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+                  <path d="m2 9 10-5 10 5-10 5L2 9Zm4 2v6q6 5 12 0v-6m4-2v7" />
+                </svg>
+              </span>
+              <strong>Sistema escolar</strong>
+              <span class="escola__contador" role="status" aria-atomic="true">4 alunos</span>
+            </div>
+
+            <!-- Sem JavaScript, a tabela completa permanece visível e os filtros ficam ocultos. -->
+            <div class="escola__filtros" hidden>
+              <label class="escola__campo">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" aria-hidden="true">
+                  <circle cx="10" cy="10" r="7" />
+                  <path d="m15 15 6 6" />
+                </svg>
+                <input type="search" aria-label="Buscar aluno por nome ou matrícula" placeholder="Buscar aluno">
+              </label>
+              <label class="escola__campo">
+                <select aria-label="Filtrar por turma">
+                  <option value="">Todas as turmas</option>
+                </select>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </label>
+            </div>
+
+            <div class="escola__resultados">
+              <table aria-label="Alunos fictícios do sistema escolar">
+                <thead>
+                  <tr>
+                    <th scope="col">Aluno</th>
+                    <th scope="col">Matrícula</th>
+                    <th scope="col">Turma</th>
+                  </tr>
+                </thead>
+                <!-- Use apenas registros fictícios. Os filtros leem diretamente as linhas abaixo. -->
+                <tbody class="escola__lista">
+                  <tr>
+                    <th scope="row">
+                      <span class="escola__aluno">
+                        <span class="escola__iniciais" aria-hidden="true">AL</span>
+                        <span class="escola__nome">Ana Lima</span>
+                      </span>
+                    </th>
+                    <td>AL-1024</td>
+                    <td>1º A</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">
+                      <span class="escola__aluno">
+                        <span class="escola__iniciais" aria-hidden="true">CA</span>
+                        <span class="escola__nome">Caio Alves</span>
+                      </span>
+                    </th>
+                    <td>AL-1031</td>
+                    <td>2º B</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">
+                      <span class="escola__aluno">
+                        <span class="escola__iniciais" aria-hidden="true">LD</span>
+                        <span class="escola__nome">Lívia Dias</span>
+                      </span>
+                    </th>
+                    <td>AL-1045</td>
+                    <td>1º A</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">
+                      <span class="escola__aluno">
+                        <span class="escola__iniciais" aria-hidden="true">RL</span>
+                        <span class="escola__nome">Rafael Luz</span>
+                      </span>
+                    </th>
+                    <td>AL-1052</td>
+                    <td>2º B</td>
+                  </tr>
+                </tbody>
+                <tbody class="escola__sem-resultados" hidden>
+                  <tr>
+                    <td colspan="3" class="escola__vazio">
+                      Nenhum aluno encontrado.
+                      <button type="button">Limpar filtros</button>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <figcaption class="escola__aviso">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 16v-5m0-3v.1" />
+              </svg>
+              Demonstração ilustrativa com dados fictícios
+            </figcaption>
+          </figure>
+        </article>
+      </div>
+    </section>
+
+    <section class="secao servicos" id="servicos" aria-labelledby="titulo-servicos">
+      <div class="container">
+        <div class="cabecalho-secao" data-entrada>
+          <p class="rotulo">Serviços</p>
+          <h2 id="titulo-servicos">Como posso ajudar você?</h2>
+          <p>Soluções em informática e tecnologia para necessidades pessoais, acadêmicas e comerciais.</p>
+        </div>
+        <!-- O JavaScript acrescenta cada pedido ao link do WhatsApp da seção Contato. -->
+        <ol class="lista-servicos">
+          <li data-entrada>
+            <h3>Desenvolvimento de sites</h3>
+            <p>Criação de sites pessoais, comerciais, institucionais, portfólios e páginas de divulgação. Projetos mais
+              complexos mediante avaliação.</p>
+            <a class="orcamento" href="#contato" data-pedido="a criação de um site">Solicitar orçamento</a>
+          </li>
+          <li data-entrada>
+            <h3>Sistemas e bancos de dados</h3>
+            <p>Desenvolvimento de sistemas simples, estruturação de bancos de dados e organização de informações
+              digitais.</p>
+            <a class="orcamento" href="#contato" data-pedido="um projeto de sistemas e bancos de dados">Solicitar
+              orçamento</a>
+          </li>
+          <li data-entrada>
+            <h3>Manutenção de computadores</h3>
+            <p>Formatação, manutenção, instalação de programas e configuração de computadores.</p>
+            <a class="orcamento" href="#contato" data-pedido="a manutenção de um computador">Solicitar orçamento</a>
+          </li>
+          <li data-entrada>
+            <h3>Suporte técnico</h3>
+            <p>Auxílio na resolução de problemas de informática, configurações e dificuldades relacionadas ao uso de
+              computadores.</p>
+            <a class="orcamento" href="#contato" data-pedido="suporte técnico em informática">Solicitar orçamento</a>
+          </li>
+          <li data-entrada>
+            <h3>Configuração de redes</h3>
+            <p>Configuração básica de redes e auxílio em problemas de conectividade.</p>
+            <a class="orcamento" href="#contato" data-pedido="a configuração de uma rede de computadores">Solicitar
+              orçamento</a>
+          </li>
+          <li data-entrada>
+            <h3>Documentos e apresentações</h3>
+            <p>Digitação, formatação de documentos, organização de arquivos e criação de apresentações profissionais.
+            </p>
+            <a class="orcamento" href="#contato" data-pedido="a preparação de documentos e apresentações">Solicitar
+              orçamento</a>
+          </li>
+          <li data-entrada>
+            <h3>Design e edição de imagens</h3>
+            <p>Criação de artes digitais, materiais gráficos e edição de imagens.</p>
+            <a class="orcamento" href="#contato" data-pedido="um trabalho de design e edição de imagens">Solicitar
+              orçamento</a>
+          </li>
+          <li data-entrada>
+            <h3>Aulas de informática</h3>
+            <p>Orientação individual e aulas de informática básica, respeitando o ritmo de aprendizagem de cada pessoa.
+            </p>
+            <a class="orcamento" href="#contato" data-pedido="aulas de informática básica">Solicitar orçamento</a>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="secao secao--suave" id="oportunidades" aria-labelledby="titulo-oportunidades">
+      <div class="container oportunidades">
+        <div data-entrada>
+          <div class="cabecalho-secao">
+            <p class="rotulo">Objetivos profissionais</p>
+            <h2 id="titulo-oportunidades">Aberto a novas oportunidades</h2>
+          </div>
+          <p>Estou em busca da minha primeira oportunidade profissional na área de tecnologia, onde possa aplicar meus
+            conhecimentos, adquirir experiência e contribuir com dedicação e responsabilidade. Também estou disponível
+            para projetos independentes e prestação de serviços.</p>
+          <p class="detalhe"><svg class="icone" aria-hidden="true">
+              <use href="#i-clock"></use>
+            </svg>Final da tarde e período da noite, com horários a combinar e respeitando os limites aplicáveis à minha
+            idade.</p>
+          <p class="detalhe"><svg class="icone" aria-hidden="true">
+              <use href="#i-map-pin"></use>
+            </svg>Presencial em Itaituba, Pará, ou remoto.</p>
+        </div>
+        <div data-entrada>
+          <h3>Áreas de interesse</h3>
+          <ul class="etiquetas">
+            <li>Desenvolvimento de sites</li>
+            <li>Programação</li>
+            <li>Desenvolvimento de software</li>
+            <li>Suporte técnico</li>
+            <li>Auxiliar de informática</li>
+            <li>Banco de dados</li>
+            <li>Projetos freelancer</li>
+            <li>Trabalho remoto</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao contato" id="contato" aria-labelledby="titulo-contato">
+      <div class="container contato__conteudo">
+        <div class="cabecalho-secao" data-entrada>
+          <p class="rotulo">Contato</p>
+          <h2 id="titulo-contato">Vamos conversar?</h2>
+          <p>Tem uma oportunidade profissional, precisa de um serviço de informática ou deseja desenvolver um projeto?
+            Entre em contato comigo.</p>
+          <div class="acoes-contato">
+            <a class="botao primario" id="whatsapp" href="https://wa.me/5593991743705" target="_blank"
+              rel="noopener noreferrer">
+              <img src="assets/icons/whatsapp.svg" width="20" height="20" alt="">Conversar pelo WhatsApp
+            </a>
+            <a class="botao secundario" id="orcamento-geral" href="#servicos">Solicitar orçamento</a>
+          </div>
+        </div>
+        <address data-entrada>
+          <strong>Gabriel Dembinski dos Santos</strong>
+          <p class="detalhe"><svg class="icone" aria-hidden="true">
+              <use href="#i-map-pin"></use>
+            </svg>Itaituba, Pará — Brasil</p>
+          <div class="email">
+            <a id="email" href="mailto:gabrieldembinskigg55@gmail.com">
+              <svg class="icone" aria-hidden="true">
+                <use href="#i-mail"></use>
+              </svg>
+              <span>Enviar um e-mail <span class="endereco">gabrieldembinskigg55@gmail.com</span></span>
+            </a>
+            <button type="button" class="botao-icone copiar" aria-label="Copiar endereço de e-mail"
+              title="Copiar endereço de e-mail">
+              <svg class="icone" aria-hidden="true">
+                <use href="#i-copy"></use>
+              </svg>
+            </button>
+          </div>
+          <span class="aviso" role="status" aria-live="polite"></span>
+          <!-- Adicione os links de GitHub e LinkedIn somente quando tiver os endereços. -->
+          <div class="redes"></div>
+        </address>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <div class="rodape__principal">
+        <a class="marca" href="#inicio" aria-label="Gabriel Dembinski, início">
+          <svg aria-hidden="true">
+            <use href="#gd"></use>
+          </svg>
+        </a>
+        <div>
+          <strong>Gabriel Dembinski dos Santos</strong>
+          <p>Desenvolvimento Web e Suporte Técnico</p>
+          <p>Itaituba, Pará — Brasil</p>
+        </div>
+        <nav aria-label="Links rápidos">
+          <a href="#sobre">Sobre mim</a>
+          <a href="#projetos">Projetos</a>
+          <a href="#servicos">Serviços</a>
+          <a href="#contato">Contato</a>
+        </nav>
+        <a class="botao-icone voltar" href="#inicio" aria-label="Voltar ao início" title="Voltar ao início">
+          <svg class="icone" aria-hidden="true">
+            <use href="#i-arrow"></use>
+          </svg>
+        </a>
+      </div>
+      <p class="direitos">© <span id="ano"></span> Gabriel Dembinski dos Santos. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+</body>
+
+</html>
